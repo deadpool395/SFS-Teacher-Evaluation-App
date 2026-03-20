@@ -1,0 +1,26 @@
+body {
+    font-family: Arial;
+    background: #f4f6f9;
+  }
+  
+  .container {
+    width: 700px;
+    margin: 40px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+  }
+  
+  .question {
+    margin-bottom: 15px;
+  }
+  
+  .scale label {
+    margin-right: 10px;
+  }
+
+  .progress-bar {
+  transition: width 0.4s ease;
+}
+
+  

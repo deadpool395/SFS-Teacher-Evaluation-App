@@ -1,0 +1,75 @@
+{
+    "domains": [
+      {
+        "name": "Assessment & Data Use",
+        "questions": [
+          "I use formative assessment routinely to gauge understanding.",
+          "I analyze student data to tailor interventions and support.",
+          "I provide timely, specific feedback that promotes growth.",
+          "I ensure timely correction & return of work with meaningful feedback."
+        ]
+      },
+      {
+        "name": "Instructional Design & Delivery",
+        "questions": [
+          "I design lessons that are well structured and engaging.",
+          "I foster critical thinking and inquiry across subjects.",
+          "I incorporate real-world, cross-disciplinary contexts in learning.",
+          "I use new pedagogical approaches/methodologies."
+        ]
+      },
+      {
+        "name": "Professional Responsibility & Compliance",
+        "questions": [
+          "I consistently submit lesson plans, assessments, and documentation on time.",
+          "I complete syllabus coverage as per the academic timeline.",
+          "I implement new strategies learned from training or research."
+        ]
+      },
+      {
+        "name": "REFLECTIVE OPEN-ENDED QUESTIONS",
+        "questions": [
+          "What proud milestone reflects your growth this year?",
+          "How do you foster a sense of responsibility in students?",
+          "What was a challenge you overcome, and how?",
+          "What is one specific area you want to grow next year?",
+          "What are the extra initiatives/activities/responsibilities/certificate courses you individually or in a team undertook for the past year 2025-2026? List and upload them with proper document attachments."
+        ]
+      },
+      {
+        "name": "Social-Emotional Learning & Well-being",
+        "questions": [
+          "I nurture emotional safety and trust in my classroom.",
+          "I teach coping strategies for stress, conflicts, and resilience.",
+          "I empower students to be kind, ethical, aware and strong.",
+          "I foster a collaborative, respectful, and responsible class culture.",
+          "I model curiosity, learning from mistakes and resilience."
+        ]
+      },
+      {
+        "name": "Student Agency & Personalised Learning",
+        "questions": [
+          "I facilitate student-led learning and autonomy.",
+          "I engage students in self-assessment.",
+          "I encourage students to take risks and celebrate effort.",
+          "I help students set personal and academic goals.",
+          "I cultivate student voice, choice, and leadership opportunities."
+        ]
+      },
+      {
+        "name": "Technology Integration",
+        "questions": [
+          "I use technology thoughtfully to enhance learning.",
+          "I encourage students to use technology safely and responsibly."
+        ]
+      },
+      {
+        "name": "Values & Ethos (SFS Core)",
+        "questions": [
+          "I model SFS's core values in attitude and practice.",
+          "I integrate 'From Smart to Heart' into my instruction daily."
+        ]
+      }
+    ]
+  }
+  

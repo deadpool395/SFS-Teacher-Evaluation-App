@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teacher Self Evaluation</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background: linear-gradient(135deg, #4e73df, #1cc88a);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .main-wrapper {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .card {
+      border-radius: 20px;
+      width: 100%;
+      max-width: 800px;
+    }
+
+    .scale label {
+      margin-right: 10px;
+      cursor: pointer;
+      margin-bottom: 5px;
+    }
+
+    .btn-custom {
+      transition: 0.3s ease;
+    }
+
+    .btn-custom:hover {
+      transform: scale(0.97);
+    }
+
+    .rating-box {
+      background: #f8f9fc;
+      padding: 15px;
+      border-radius: 12px;
+      font-size: 14px;
+    }
+
+    footer {
+      margin-top: auto;
+    }
+
+    .fade-in {
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+    /* Mobile Adjustments */
+    @media (max-width: 576px) {
+      h1 {
+        font-size: 20px;
+      }
+
+      h3 {
+        font-size: 18px;
+      }
+
+      .rating-box {
+        font-size: 13px;
+      }
+
+      .btn-lg {
+        font-size: 16px;
+      }
+
+      /* Question Block Styling */
+.question {
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 20px;   /* spacing between questions */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  transition: 0.2s ease;
+}
+
+.question:hover {
+  transform: translateY(-2px);
+}
+
+/* Question text spacing */
+.question p {
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+/* Scale spacing */
+.scale {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.scale label {
+  background: #f1f3f5;
+  padding: 6px 10px;
+  border-radius: 8px;
+  transition: 0.2s;
+}
+
+.scale input[type="radio"]:checked + span {
+  font-weight: bold;
+}
+
+/* Textarea spacing */
+textarea {
+  margin-top: 8px;
+}
+
+.progress-bar {
+  transition: width 0.4s ease;
+}
+
+    }
+  </style>
+</head>
+<body>
+
+<div class="main-wrapper">
+
+  <div class="card shadow-lg p-4">
+
+    <!-- Logo -->
+    <div class="text-center mb-3">
+      <img src="logo2.png" alt="School Logo" class="img-fluid" style="max-height:120px;">
+    </div>
+
+    <h1 class="text-center mb-3 text-primary">
+      SFS Teacher 👩‍🏫 Self Appraisal Form 2025-2026
+    </h1>
+
+    <h6 class="text-center mb-3 text-primary">
+      Key Dimensions of My Teaching Practice 👨‍🏫
+    </h6>
+
+    <div class="rating-box mb-4">
+      <strong>Rating Scale (Linear Scale 1–5):</strong>
+      <ul class="mb-0">
+        <li>1 – Needs significant improvement</li>
+        <li>2 – Developing</li>
+        <li>3 – Proficient</li>
+        <li>4 – Highly effective</li>
+        <li>5 – Exemplary</li>
+      </ul>
+    </div>
+
+    <!-- Name Section -->
+    <div id="nameSection" class="text-center">
+      <input type="text" id="teacherName" class="form-control mb-3" placeholder="Enter your full name">
+      <button class="btn btn-primary btn-lg btn-custom w-100" onclick="startEvaluation()">
+        Start Evaluation
+      </button>
+    </div>
+
+    <!-- Question Section -->
+    <div id="questionSection" style="display:none;">
+
+      <!-- Progress Bar -->
+        <div class="mb-3" id="progressContainer" style="display:none;">
+          <div class="d-flex justify-content-between mb-1">
+            <small id="progressText"></small>
+            <small id="progressPercent"></small>
+          </div>
+          <div class="progress" style="height: 8px;">
+            <div id="progressBar" class="progress-bar bg-success" 
+                role="progressbar" style="width: 0%;">
+            </div>
+          </div>
+        </div>
+
+      <h4 id="domainTitle" class="text-success mb-3" style="display:none;"></h4>
+      <div id="questionsContainer"></div>
+
+      <button id="nextBtn" class="btn btn-success btn-lg btn-custom mt-3 w-100" onclick="nextDomain()">
+        <span id="btnText">Next</span>
+        <span id="btnSpinner" class="spinner-border spinner-border-sm ms-2 d-none"></span>
+      </button>
+    </div>
+
+    <!-- Thank You Section -->
+    <div id="thankYou" style="display:none;" class="text-center">
+      <h4 class="text-success">Thank you!</h4>
+      <p>Your responses have been submitted successfully.</p>
+
+      <button class="btn btn-outline-primary btn-lg btn-custom mt-3 w-100" onclick="goHome()">
+        Home
+      </button>
+    </div>
+
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="text-center">
+  <div class="py-3 px-3 text-white" style="background: rgba(0,0,0,0.25);">
+    <small>
+      © 2026 | Powered by <strong>Daniel</strong>
+    </small>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
